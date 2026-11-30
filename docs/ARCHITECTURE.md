@@ -1,0 +1,2 @@
+# Platform architecture
+Public source: reusable UI, validation, tests and integration adapters. Private runtime: authenticated records, reports, assets and business data. Separate presentation and workspace views share one data contract. Use existing licensed libraries before custom implementation. Git integration should generate previews from development branches; production promotion requires reviewed tests and explicit approval. Keep the existing deployment until migration is verified.
