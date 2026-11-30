@@ -15,40 +15,56 @@
       "name": "Refine",
       "source": "https://github.com/refinedev/refine",
       "version": null,
-      "license": null,
+      "license": "MIT (upstream documentation)",
       "score": null,
-      "status": "candidate",
-      "tested": false
+      "status": "source-reviewed",
+      "tested": false,
+      "strength": "headless React, auth/access/i18n providers",
+      "gap": "requires UI composition",
+      "license_source": "https://github.com/refinedev/refine/blob/main/documentation/docs/further-readings/license.md",
+      "reviewed_at": "2026-12-01"
     },
     {
       "domain": "admin",
       "name": "React Admin",
       "source": "https://github.com/marmelab/react-admin",
       "version": null,
-      "license": null,
+      "license": "MIT (upstream documentation)",
       "score": null,
-      "status": "candidate",
-      "tested": false
+      "status": "source-reviewed",
+      "tested": false,
+      "strength": "data providers, filtering, undo, Material UI",
+      "gap": "requires RTL and custom provider validation",
+      "license_source": "https://github.com/marmelab/react-admin/blob/master/LICENSE.md",
+      "reviewed_at": "2026-12-01"
     },
     {
       "domain": "presentation",
       "name": "Slidev",
       "source": "https://github.com/slidevjs/slidev",
       "version": null,
-      "license": null,
+      "license": "MIT (upstream documentation)",
       "score": null,
-      "status": "candidate",
-      "tested": false
+      "status": "source-reviewed",
+      "tested": false,
+      "strength": "Markdown and Vue presentations",
+      "gap": "separate Vue stack",
+      "license_source": "https://github.com/slidevjs/slidev/blob/main/LICENSE",
+      "reviewed_at": "2026-12-01"
     },
     {
       "domain": "presentation",
       "name": "Reveal.js",
       "source": "https://github.com/hakimel/reveal.js",
       "version": null,
-      "license": null,
+      "license": "MIT (upstream documentation)",
       "score": null,
-      "status": "candidate",
-      "tested": false
+      "status": "source-reviewed",
+      "tested": false,
+      "strength": "HTML presentation, PDF, nested slides",
+      "gap": "requires content and RTL tests",
+      "license_source": "https://github.com/hakimel/reveal.js",
+      "reviewed_at": "2026-12-01"
     },
     {
       "domain": "BI",
