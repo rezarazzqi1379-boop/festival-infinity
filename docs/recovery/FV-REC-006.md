@@ -1,0 +1,2 @@
+# FV-REC-006
+Recovered v2.9 baseline SHA256 64836ca47bea71a0688264b687ac350be99778bb40ad8017bf53cb5573335263. Extracted nine inline CSS blocks and one inline JS block into separate files, with per-module SHA256 manifest. Node --check passed. Reverse substitution reproduced original bytes exactly; ZIP CRC passed. Modular browser behavior not yet tested. Package retained privately pending rights review; RAPID original source migration remains open. No production change.
