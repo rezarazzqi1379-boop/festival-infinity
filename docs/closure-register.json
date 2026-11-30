@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "RAPID",
+      "status": "open",
+      "acceptance": "original export or tested feature reconstruction",
+      "evidence": []
+    },
+    {
+      "id": "CI",
+      "status": "open",
+      "acceptance": "successful hosted build and tests",
+      "evidence": []
+    },
+    {
+      "id": "PR",
+      "status": "open",
+      "acceptance": "conflicts resolved and review passed",
+      "evidence": []
+    },
+    {
+      "id": "AUTH",
+      "status": "open",
+      "acceptance": "real authorized sessions and RLS checks",
+      "evidence": []
+    },
+    {
+      "id": "DATA",
+      "status": "open",
+      "acceptance": "shared CRUD and migration reconciliation",
+      "evidence": []
+    },
+    {
+      "id": "ADMIN",
+      "status": "open",
+      "acceptance": "working Persian management UI",
+      "evidence": []
+    },
+    {
+      "id": "AGENTS",
+      "status": "open",
+      "acceptance": "isolated runner successful task",
+      "evidence": []
+    },
+    {
+      "id": "DESIGN",
+      "status": "open",
+      "acceptance": "RTL mobile accessibility checks",
+      "evidence": []
+    },
+    {
+      "id": "RELEASE",
+      "status": "open",
+      "acceptance": "protected preview and approved promotion",
+      "evidence": []
+    }
+  ]
+}
