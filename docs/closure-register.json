@@ -16,6 +16,12 @@
           "type": "local mock test",
           "date": "2026-11-30",
           "result": "16/16 pass on Node 22.16; manually reproduced current seven source/test files; no hosted CI or real session verified"
+        },
+        {
+          "type": "Vercel hosted build",
+          "deployment": "dpl_B6ENHUtgvipErMv3nfdGwemk4Le4",
+          "sourceCommit": "3331185791f38203261f59bbdd962e768ff7a983",
+          "result": "READY; 16 mock tests passed, Vite build succeeded; selected 12 GitHub files plus deployment config; Git source request 429; no lockfile, real login or browser QA verified"
         }
       ]
     },
@@ -34,6 +40,12 @@
           "type": "local mock test",
           "date": "2026-11-30",
           "result": "16/16 pass on Node 22.16; manually reproduced current seven source/test files; no hosted CI or real session verified"
+        },
+        {
+          "type": "Vercel hosted build",
+          "deployment": "dpl_B6ENHUtgvipErMv3nfdGwemk4Le4",
+          "sourceCommit": "3331185791f38203261f59bbdd962e768ff7a983",
+          "result": "READY; 16 mock tests passed, Vite build succeeded; selected 12 GitHub files plus deployment config; Git source request 429; no lockfile, real login or browser QA verified"
         }
       ]
     },
@@ -53,7 +65,14 @@
       "id": "ADMIN",
       "status": "open",
       "acceptance": "working Persian management UI",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "Vercel hosted build",
+          "deployment": "dpl_B6ENHUtgvipErMv3nfdGwemk4Le4",
+          "sourceCommit": "3331185791f38203261f59bbdd962e768ff7a983",
+          "result": "READY; 16 mock tests passed, Vite build succeeded; selected 12 GitHub files plus deployment config; Git source request 429; no lockfile, real login or browser QA verified"
+        }
+      ]
     },
     {
       "id": "AGENTS",
@@ -71,7 +90,14 @@
       "id": "RELEASE",
       "status": "open",
       "acceptance": "protected preview and approved promotion",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "Vercel hosted build",
+          "deployment": "dpl_B6ENHUtgvipErMv3nfdGwemk4Le4",
+          "sourceCommit": "3331185791f38203261f59bbdd962e768ff7a983",
+          "result": "READY; 16 mock tests passed, Vite build succeeded; selected 12 GitHub files plus deployment config; Git source request 429; no lockfile, real login or browser QA verified"
+        }
+      ]
     }
   ]
 }
