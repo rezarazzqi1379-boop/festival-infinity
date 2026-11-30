@@ -46,6 +46,11 @@
           "deployment": "dpl_B6ENHUtgvipErMv3nfdGwemk4Le4",
           "sourceCommit": "3331185791f38203261f59bbdd962e768ff7a983",
           "result": "READY; 16 mock tests passed, Vite build succeeded; selected 12 GitHub files plus deployment config; Git source request 429; no lockfile, real login or browser QA verified"
+        },
+        {
+          "type": "configured preview",
+          "deployment": "dpl_6ubEWz6J6nQK2XeVkbAqwjNCBLya",
+          "result": "READY; preview-only public Supabase configuration; 81 modules, 114.14 kB main JS; redeploy used npm run build, not npm test; actual browser/login/CRUD not verified; no production promotion"
         }
       ]
     },
@@ -58,6 +63,11 @@
           "type": "local mock test",
           "date": "2026-11-30",
           "result": "16/16 pass on Node 22.16; manually reproduced current seven source/test files; no hosted CI or real session verified"
+        },
+        {
+          "type": "configured preview",
+          "deployment": "dpl_6ubEWz6J6nQK2XeVkbAqwjNCBLya",
+          "result": "READY; preview-only public Supabase configuration; 81 modules, 114.14 kB main JS; redeploy used npm run build, not npm test; actual browser/login/CRUD not verified; no production promotion"
         }
       ]
     },
@@ -71,6 +81,11 @@
           "deployment": "dpl_B6ENHUtgvipErMv3nfdGwemk4Le4",
           "sourceCommit": "3331185791f38203261f59bbdd962e768ff7a983",
           "result": "READY; 16 mock tests passed, Vite build succeeded; selected 12 GitHub files plus deployment config; Git source request 429; no lockfile, real login or browser QA verified"
+        },
+        {
+          "type": "configured preview",
+          "deployment": "dpl_6ubEWz6J6nQK2XeVkbAqwjNCBLya",
+          "result": "READY; preview-only public Supabase configuration; 81 modules, 114.14 kB main JS; redeploy used npm run build, not npm test; actual browser/login/CRUD not verified; no production promotion"
         }
       ]
     },
@@ -96,6 +111,11 @@
           "deployment": "dpl_B6ENHUtgvipErMv3nfdGwemk4Le4",
           "sourceCommit": "3331185791f38203261f59bbdd962e768ff7a983",
           "result": "READY; 16 mock tests passed, Vite build succeeded; selected 12 GitHub files plus deployment config; Git source request 429; no lockfile, real login or browser QA verified"
+        },
+        {
+          "type": "configured preview",
+          "deployment": "dpl_6ubEWz6J6nQK2XeVkbAqwjNCBLya",
+          "result": "READY; preview-only public Supabase configuration; 81 modules, 114.14 kB main JS; redeploy used npm run build, not npm test; actual browser/login/CRUD not verified; no production promotion"
         }
       ]
     }
