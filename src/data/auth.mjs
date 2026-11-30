@@ -4,7 +4,7 @@ export function authRepository(client) {
   async function membership() {
     const member=await resolveMembership(client);
     if(!member.canRead) return null;
-    return {role:member.role,canWrite:member.canWrite};
+    return {userId:member.userId,role:member.role,canWrite:member.canWrite};
   }
   async function signOut(){
     const {error}=await client.auth.signOut();
