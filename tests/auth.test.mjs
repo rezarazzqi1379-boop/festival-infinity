@@ -7,3 +7,5 @@ test('editor can write',async()=>assert.equal((await fixture('editor').repo.memb
 test('admin can write',async()=>assert.equal((await fixture('admin').repo.membership()).canWrite,true));
 test('no session',async()=>assert.equal(await fixture(null,null).repo.membership(),null));
 test('nonmember signs out',async()=>{const f=fixture(null);await assert.rejects(f.repo.signIn('test@example.invalid','test'),/Membership required/);assert.equal(f.signedOut(),true)});
+
+test('membership preserves user identity',async()=>assert.equal((await fixture('viewer').repo.membership()).userId,'u'));
