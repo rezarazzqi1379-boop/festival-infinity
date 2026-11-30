@@ -1,0 +1,2 @@
+# Component acquisition registry
+Recovered deployment inventory (not yet imported): Chart.js (charts), Kashi (RTL UI), jalaali-js (calendar), multi-page editorial layouts and typography labs. Verify exact upstream versions, license notices and source completeness before import. Prefer one library per capability. Never commit font binaries, private datasets or assets with uncertain rights. Status: discovered, not integrated in this repository.
