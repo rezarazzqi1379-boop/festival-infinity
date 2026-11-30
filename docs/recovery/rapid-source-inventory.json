@@ -1,0 +1,410 @@
+{
+  "deployment": "dpl_BZtLLkgsMwVTC8KbCapbGfNqdBhX",
+  "note": "Provider UIDs are not verified SHA256 hashes",
+  "files": [
+    {
+      "path": "src/app.js",
+      "uid": "405a246f569942b2cd7533771d9bead901c569c0"
+    },
+    {
+      "path": "src/assets/Estedad.woff2",
+      "uid": "bfd678524f8876ccd69b3eb97d56eaf27d94f1a5"
+    },
+    {
+      "path": "src/assets/Vazirmatn-arabic.woff2",
+      "uid": "55397bc2e59d1bf652fd82609872ac3acecb7618"
+    },
+    {
+      "path": "src/assets/Vazirmatn-latin.woff2",
+      "uid": "ee0a5328e85617615ea3ee67cd75fc418148e92b"
+    },
+    {
+      "path": "src/assets/atelier-design.jpg",
+      "uid": "3faca3f002135d8bfbd09c5ec2910d48a6b6e50a"
+    },
+    {
+      "path": "src/assets/food-hall.webp",
+      "uid": "a5de5bacd2ad221a67a78ad321762d62d8185683"
+    },
+    {
+      "path": "src/assets/isle-design.jpg",
+      "uid": "505db7d423866569a00a2e5b9aee80dfbb730169"
+    },
+    {
+      "path": "src/assets/journal.webp",
+      "uid": "c2af114e6806814fe075d437d1263092bcc272ae"
+    },
+    {
+      "path": "src/assets/midblock-design.jpg",
+      "uid": "72145e063b54529e0c4abe3575c025ad941b99be"
+    },
+    {
+      "path": "src/design/fonts/Estedad.woff2",
+      "uid": "bfd678524f8876ccd69b3eb97d56eaf27d94f1a5"
+    },
+    {
+      "path": "src/design/fonts/Vazirmatn-arabic.woff2",
+      "uid": "55397bc2e59d1bf652fd82609872ac3acecb7618"
+    },
+    {
+      "path": "src/design/fonts/Vazirmatn-latin.woff2",
+      "uid": "ee0a5328e85617615ea3ee67cd75fc418148e92b"
+    },
+    {
+      "path": "src/design/fonts/Sahel.ttf",
+      "uid": "dba513db7232e663937cf3163cbb9e55bcbcea2a"
+    },
+    {
+      "path": "src/design/fonts/Samim-Bold.woff2",
+      "uid": "fb3cc45de1dce802c81c8d8fbf39cfc477dbfdb0"
+    },
+    {
+      "path": "src/design/fonts/Samim.woff2",
+      "uid": "7875a3c35508db3f3ccff5c81731a7e9a75f4e78"
+    },
+    {
+      "path": "src/design/fonts/Shabnam-Bold.woff2",
+      "uid": "051f4404ce5c43aa9607e60cf97c57294832d15d"
+    },
+    {
+      "path": "src/design/fonts/Shabnam.woff2",
+      "uid": "be410571f03c1e510820b757d58b5c142ca4e5c5"
+    },
+    {
+      "path": "src/design/evidence/atelier-desktop.jpg",
+      "uid": "3faca3f002135d8bfbd09c5ec2910d48a6b6e50a"
+    },
+    {
+      "path": "src/design/evidence/isle-desktop.jpg",
+      "uid": "505db7d423866569a00a2e5b9aee80dfbb730169"
+    },
+    {
+      "path": "src/design/evidence/midblock-desktop.jpg",
+      "uid": "72145e063b54529e0c4abe3575c025ad941b99be"
+    },
+    {
+      "path": "src/design/evidence/atelier-mobile.jpg",
+      "uid": "524b48963be51a62066e14524884b004aa7fbe71"
+    },
+    {
+      "path": "src/design/evidence/atelier-story-mobile.jpg",
+      "uid": "8857acddf0d384c4bf3afd777618285a5c739d6a"
+    },
+    {
+      "path": "src/design/evidence/cycle01-a-desktop.jpg",
+      "uid": "203105def0e595f5bd1d84c781d9fb0cd2e5002f"
+    },
+    {
+      "path": "src/design/evidence/cycle01-b-desktop.jpg",
+      "uid": "26904195fea9808cb5bdc9021eda3a7dc0d234e0"
+    },
+    {
+      "path": "src/design/evidence/cycle01-c-desktop.jpg",
+      "uid": "52bbde5cd1c07d0c7b2ac40ffe185bd6d42686b9"
+    },
+    {
+      "path": "src/design/evidence/cycle01-isle-english-before.jpg",
+      "uid": "30baf2ed885b72e4be89c04a91d38da33383cb22"
+    },
+    {
+      "path": "src/design/evidence/hybrid-desktop.jpg",
+      "uid": "979991236cfd39e10252603c245f448420aaa9c8"
+    },
+    {
+      "path": "src/design/evidence/hybrid-mobile.jpg",
+      "uid": "d93707e950fd7f29c5e8584b92e58641aee0ee9f"
+    },
+    {
+      "path": "src/design/evidence/hybrid-story-mobile.jpg",
+      "uid": "4bcd2fbfa6a4c566c460c9f08f71a5830b7cfaa9"
+    },
+    {
+      "path": "src/design/evidence/isle-mobile.jpg",
+      "uid": "f97ec50602e5bbb96b927a4be2e4761aa71da180"
+    },
+    {
+      "path": "src/design/evidence/isle-story-mobile.jpg",
+      "uid": "58b7eb80c72cbb52dc5eb1e4937abe2623d79aa7"
+    },
+    {
+      "path": "src/design/evidence/midblock-mobile.jpg",
+      "uid": "6916946600fa315c5bf22579ac8693bbbcb85492"
+    },
+    {
+      "path": "src/design/evidence/midblock-story-mobile.jpg",
+      "uid": "0826aab309daeac68dd83442a1869054e8f70b0c"
+    },
+    {
+      "path": "src/design/atelier-story.html",
+      "uid": "fc70e57ce645a6db19be07c8f1988603620b79a6"
+    },
+    {
+      "path": "src/design/atelier.html",
+      "uid": "6c65cf65c61da85f029b09deb1a937f050ee5701"
+    },
+    {
+      "path": "src/design/calendar-demo.js",
+      "uid": "a39ccd255bbbbffae0c158aa525cef6ee9b72fe8"
+    },
+    {
+      "path": "src/design/comparison.html",
+      "uid": "ea836b0f10fe111dc8a416a93d365aabb9c234dc"
+    },
+    {
+      "path": "src/design/cycle.css",
+      "uid": "18cb324b6e6631d2880464ad4e09831f390e5d08"
+    },
+    {
+      "path": "src/design/cycle.js",
+      "uid": "cf4598a39c666fdcdb609b8c978e0365b7743774"
+    },
+    {
+      "path": "src/design/data.html",
+      "uid": "9e92ef4cd65811ce4c8b95fb54b74d2ae2af4aa1"
+    },
+    {
+      "path": "src/design/hybrid-story.html",
+      "uid": "1fd5484768a7723d4f5a138f7f1fc5bd775af316"
+    },
+    {
+      "path": "src/design/hybrid.html",
+      "uid": "ff1f9855b31d30a10e53adc208dacd4a6a5bfee0"
+    },
+    {
+      "path": "src/design/index.html",
+      "uid": "03ab2783073857ad6c7de8301d3e56bf0b2da3db"
+    },
+    {
+      "path": "src/design/isle-story.html",
+      "uid": "021b42033fff064e2af28a2cb28ad52b745f2d06"
+    },
+    {
+      "path": "src/design/isle.html",
+      "uid": "a421c7fa1dcf656a5c226779098901b9e5c62ac3"
+    },
+    {
+      "path": "src/design/jalaali.js",
+      "uid": "018c3c47333ce656ac9ca8a1d44af143a08d8d4e"
+    },
+    {
+      "path": "src/design/kashi-demo.html",
+      "uid": "151fb793c9033c1bf4949e69f9292b9df4eb965a"
+    },
+    {
+      "path": "src/design/kashi.nofont.css",
+      "uid": "1b54f6995099d9cf8ae03e6b9632f01ed71ff93c"
+    },
+    {
+      "path": "src/design/licenses.html",
+      "uid": "b0efefc3e8b2a00786883f3547d181037d340150"
+    },
+    {
+      "path": "src/design/licenses/Estedad-OFL.txt",
+      "uid": "bb4751009264182c08e1779cca5b77aed8a46bf1"
+    },
+    {
+      "path": "src/design/licenses/Isle-MIT.txt",
+      "uid": "335b65d71ba31b131680856330a2d73c7765074f"
+    },
+    {
+      "path": "src/design/licenses/Sahel-OFL.txt",
+      "uid": "d2889ebcc269604a8470a4605df07b58d7257de8"
+    },
+    {
+      "path": "src/design/licenses/Samim-OFL.txt",
+      "uid": "41308704844c6718d5284ea78d7493a1566917ff"
+    },
+    {
+      "path": "src/design/licenses/Shabnam-OFL.txt",
+      "uid": "fb6d99f61b829940177cdab562dc98f9f67f6af4"
+    },
+    {
+      "path": "src/design/licenses/Vazirmatn-OFL.txt",
+      "uid": "ae086847152e98a9d928a5ae24d2f5d91284f727"
+    },
+    {
+      "path": "src/design/licenses/jalaali-MIT.txt",
+      "uid": "3fb9c7dd87ed3421d1eab3c73b47dcf63c1bda98"
+    },
+    {
+      "path": "src/design/licenses/kashi-MIT.txt",
+      "uid": "aa0d8f5bec67dce55d860e3d235c439013b471b6"
+    },
+    {
+      "path": "src/design/midblock-story.html",
+      "uid": "e9a2454204d13eca12d5505aba8105f969750b44"
+    },
+    {
+      "path": "src/design/midblock.html",
+      "uid": "8500c868ccb8c2b7acc743efb47187e925fd85cb"
+    },
+    {
+      "path": "src/design/qa.html",
+      "uid": "eae7341426ea3dda931778a6c1d4c62c2610faf8"
+    },
+    {
+      "path": "src/design/still.jpg",
+      "uid": "a8906199c4eeb2d7a9ca479de99e0e3eec38c99c"
+    },
+    {
+      "path": "src/design/words.html",
+      "uid": "8314beeca18f15bba06d2d684592ac0e3d2c10a3"
+    },
+    {
+      "path": "src/type-lab/fonts/Estedad.woff2",
+      "uid": "bfd678524f8876ccd69b3eb97d56eaf27d94f1a5"
+    },
+    {
+      "path": "src/type-lab/fonts/Vazirmatn-arabic.woff2",
+      "uid": "55397bc2e59d1bf652fd82609872ac3acecb7618"
+    },
+    {
+      "path": "src/type-lab/fonts/Vazirmatn-latin.woff2",
+      "uid": "ee0a5328e85617615ea3ee67cd75fc418148e92b"
+    },
+    {
+      "path": "src/type-lab/fonts/Sahel.ttf",
+      "uid": "dba513db7232e663937cf3163cbb9e55bcbcea2a"
+    },
+    {
+      "path": "src/type-lab/fonts/Samim-Bold.woff2",
+      "uid": "fb3cc45de1dce802c81c8d8fbf39cfc477dbfdb0"
+    },
+    {
+      "path": "src/type-lab/fonts/Samim.woff2",
+      "uid": "7875a3c35508db3f3ccff5c81731a7e9a75f4e78"
+    },
+    {
+      "path": "src/type-lab/fonts/Shabnam-Bold.woff2",
+      "uid": "051f4404ce5c43aa9607e60cf97c57294832d15d"
+    },
+    {
+      "path": "src/type-lab/fonts/Shabnam.woff2",
+      "uid": "be410571f03c1e510820b757d58b5c142ca4e5c5"
+    },
+    {
+      "path": "src/type-lab/licenses/Estedad-OFL.txt",
+      "uid": "bb4751009264182c08e1779cca5b77aed8a46bf1"
+    },
+    {
+      "path": "src/type-lab/licenses/Sahel-OFL.txt",
+      "uid": "d2889ebcc269604a8470a4605df07b58d7257de8"
+    },
+    {
+      "path": "src/type-lab/licenses/Samim-OFL.txt",
+      "uid": "41308704844c6718d5284ea78d7493a1566917ff"
+    },
+    {
+      "path": "src/type-lab/licenses/Shabnam-OFL.txt",
+      "uid": "fb6d99f61b829940177cdab562dc98f9f67f6af4"
+    },
+    {
+      "path": "src/type-lab/licenses/Vazirmatn-OFL.txt",
+      "uid": "ae086847152e98a9d928a5ae24d2f5d91284f727"
+    },
+    {
+      "path": "src/type-lab/isle-original-hero.jpg",
+      "uid": "a8906199c4eeb2d7a9ca479de99e0e3eec38c99c"
+    },
+    {
+      "path": "src/type-lab/a.html",
+      "uid": "fa87aa2d5964fc5f997710734bcc36c1eeb896b5"
+    },
+    {
+      "path": "src/type-lab/b.html",
+      "uid": "94fb2d85ac9a1720d561201980c9431e5c1b4bf8"
+    },
+    {
+      "path": "src/type-lab/c.html",
+      "uid": "73406cfa6f6ea5d8a94c2fb25bcaf652217c2ab4"
+    },
+    {
+      "path": "src/type-lab/font-registry.json",
+      "uid": "20cdf6ac513ac17b566ec99a08cf9ef19eb04c72"
+    },
+    {
+      "path": "src/type-lab/genome.css",
+      "uid": "7f4cc62408b776156c93b2b7b72bffc5a29c2ffe"
+    },
+    {
+      "path": "src/type-lab/genome.js",
+      "uid": "915f90a49a0c5dbb9e0d3c4be1950db3a04eac1c"
+    },
+    {
+      "path": "src/type-lab/index.html",
+      "uid": "9fe6e1a939764b9aa11851fff90d3cda5c486dcb"
+    },
+    {
+      "path": "src/type-lab/lab.html",
+      "uid": "f0a30efeca9575517c5fff6d562db3219f9b23d9"
+    },
+    {
+      "path": "src/type-lab/qa.html",
+      "uid": "1a2e8d55510415ec49f8a36edeaab4f3192e3aaa"
+    },
+    {
+      "path": "src/vendor/kashi.nofont.css",
+      "uid": "1b54f6995099d9cf8ae03e6b9632f01ed71ff93c"
+    },
+    {
+      "path": "src/vendor/chart.umd.min.js",
+      "uid": "2f45291dce568ac7cc20e54152147395cb83b0df"
+    },
+    {
+      "path": "src/licenses/Estedad-OFL.txt",
+      "uid": "bb4751009264182c08e1779cca5b77aed8a46bf1"
+    },
+    {
+      "path": "src/licenses/Isle-MIT.txt",
+      "uid": "335b65d71ba31b131680856330a2d73c7765074f"
+    },
+    {
+      "path": "src/licenses/Vazirmatn-OFL.txt",
+      "uid": "ae086847152e98a9d928a5ae24d2f5d91284f727"
+    },
+    {
+      "path": "src/licenses/Kashi-MIT.txt",
+      "uid": "aa0d8f5bec67dce55d860e3d235c439013b471b6"
+    },
+    {
+      "path": "src/licenses/Chart-MIT.txt",
+      "uid": "4d6b89cb6184e956f1bc9af5029e946b4f1bed6c"
+    },
+    {
+      "path": "src/handover.html",
+      "uid": "5a1f2968114e13da9b7b4593e80cc5d389c85163"
+    },
+    {
+      "path": "src/index.html",
+      "uid": "6ae8dd285bb7348cb73088cbe6a710f78bdc1a0a"
+    },
+    {
+      "path": "src/licenses.html",
+      "uid": "58c0d44386b9aa75eec974f4ec061c350d3a0ef4"
+    },
+    {
+      "path": "src/model.js",
+      "uid": "ae42e7daf379e9d45dcf9c2dfd278af1eba48534"
+    },
+    {
+      "path": "src/project.json",
+      "uid": "5eea383b64d546bc0a90afafe348c25a3f77af39"
+    },
+    {
+      "path": "src/source-state.json",
+      "uid": "b8e3c52e347bc661b8979a327767be31db28b42d"
+    },
+    {
+      "path": "src/style.css",
+      "uid": "d90371e8a63b0828c916943f624d4c7eaa6280d3"
+    },
+    {
+      "path": "src/vercel.json",
+      "uid": "a21ce5acf200f92103cc40ec6765e98617a8e728"
+    },
+    {
+      "path": "src/workspace.html",
+      "uid": "64f9778d5588f95e751bb7bb2d60bb9e7a4e0ce4"
+    }
+  ]
+}
