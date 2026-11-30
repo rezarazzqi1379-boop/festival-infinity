@@ -61,6 +61,10 @@
         {
           "type": "SQL rollback fixture",
           "result": "Prior conversation executed insert of synthetic record, authenticated nonmember query returned 0, subsequent query confirmed 0 remaining fixture rows. Real sessions and member roles not verified."
+        },
+        {
+          "type": "live database transactional QA",
+          "result": "Confirmed administrator membership; simulated authenticated JWT subject; insert/update/select succeeded, updated_visible=1; rollback independently verified remaining_fixture=0. Browser sign-in and API end-to-end pending."
         }
       ]
     },
@@ -78,6 +82,10 @@
           "type": "configured preview",
           "deployment": "dpl_6ubEWz6J6nQK2XeVkbAqwjNCBLya",
           "result": "READY; preview-only public Supabase configuration; 81 modules, 114.14 kB main JS; redeploy used npm run build, not npm test; actual browser/login/CRUD not verified; no production promotion"
+        },
+        {
+          "type": "live database transactional QA",
+          "result": "Confirmed administrator membership; simulated authenticated JWT subject; insert/update/select succeeded, updated_visible=1; rollback independently verified remaining_fixture=0. Browser sign-in and API end-to-end pending."
         }
       ]
     },
