@@ -51,6 +51,10 @@
           "type": "configured preview",
           "deployment": "dpl_6ubEWz6J6nQK2XeVkbAqwjNCBLya",
           "result": "READY; preview-only public Supabase configuration; 81 modules, 114.14 kB main JS; redeploy used npm run build, not npm test; actual browser/login/CRUD not verified; no production promotion"
+        },
+        {
+          "type": "SQL rollback fixture",
+          "result": "Prior conversation executed insert of synthetic record, authenticated nonmember query returned 0, subsequent query confirmed 0 remaining fixture rows. Real sessions and member roles not verified."
         }
       ]
     },
