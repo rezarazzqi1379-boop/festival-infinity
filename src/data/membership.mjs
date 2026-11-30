@@ -7,5 +7,5 @@ export async function resolveMembership(client) {
   if(result.error) throw new Error(result.error.message);
   const role=result.data?.role;
   if(!['viewer','editor','admin'].includes(role)) return {state:'unassigned',role:null,canRead:false,canWrite:false};
-  return {state:'member',role,canRead:true,canWrite:role==='editor'||role==='admin'};
+  return {state:'member',userId:data.user.id,role,canRead:true,canWrite:role==='editor'||role==='admin'};
 }
