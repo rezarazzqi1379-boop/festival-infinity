@@ -1,0 +1,2 @@
+# Agent instructions
+Read PROJECT_STATE.md and NEXT_ACTION.md first. Reuse existing licensed components; preserve Persian RTL and accessibility. Keep business data and secrets outside this public repository. Verify changes with targeted tests. Do not deploy production or change access controls without explicit approval. Record source, version and license of third-party assets. Use small reversible commits.
