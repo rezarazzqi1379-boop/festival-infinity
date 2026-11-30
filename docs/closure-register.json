@@ -22,6 +22,12 @@
           "deployment": "dpl_B6ENHUtgvipErMv3nfdGwemk4Le4",
           "sourceCommit": "3331185791f38203261f59bbdd962e768ff7a983",
           "result": "READY; 16 mock tests passed, Vite build succeeded; selected 12 GitHub files plus deployment config; Git source request 429; no lockfile, real login or browser QA verified"
+        },
+        {
+          "type": "hosted regression preview",
+          "deployment": "dpl_685V4G85X94VizipAA7uERWghqmd",
+          "sourceCommit": "b07c2bc7bce4f67ea71aebf643245d5ad1e9d9a9",
+          "result": "23/23 mock tests passed; build READY 5s; 81 modules; configured bundle; protected preview; audit skipped and no lockfile"
         }
       ]
     },
