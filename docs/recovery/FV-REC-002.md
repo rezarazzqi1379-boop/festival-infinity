@@ -1,0 +1,2 @@
+# FV-REC-002
+Archive SHA verified against FV-REC-001; 777 entries, CRC passed. 215 text files scanned for four common private-key/token patterns, zero matches (not exhaustive). MIT license files present for Isle Thorne and Midblock; Atelier and asset rights unresolved. Local Node 22.16.0 / npm 10.9.2. Isle Thorne lock resolves Astro 7.4.13 requiring Node >=22.23.4. Actual offline npm ci failed ENOTCACHED (zwitch 2.0.4); no build claimed. Next use compatible Node and registry-enabled isolated runner, retain lockfile, audit assets before public transfer. No production changes.
