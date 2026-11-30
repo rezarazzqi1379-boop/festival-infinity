@@ -1,0 +1,11 @@
+create table public.festival_members (user_id uuid primary key references auth.users(id), role text not null check(role in ('viewer','editor','admin')));
+create table public.festival_records (id text primary key, kind text not null check(kind in ('idea','concept','research','report','decision','task','experiment','asset','campaign','metric','version','workflow')), title text not null check(length(title) between 1 and 500), body jsonb not null default '{}'::jsonb, status text not null default 'proposed', created_at timestamptz not null default now(), updated_at timestamptz not null default now());
+alter table public.festival_members enable row level security;
+alter table public.festival_records enable row level security;
+revoke all on public.festival_members,public.festival_records from anon,authenticated;
+grant select on public.festival_members to authenticated;
+grant select,insert,update on public.festival_records to authenticated;
+create policy member_self on public.festival_members for select to authenticated using(user_id=(select auth.uid()));
+create policy record_read on public.festival_records for select to authenticated using(exists(select 1 from public.festival_members where user_id=(select auth.uid())));
+create policy record_insert on public.festival_records for insert to authenticated with check(exists(select 1 from public.festival_members where user_id=(select auth.uid()) and role in ('editor','admin')));
+create policy record_update on public.festival_records for update to authenticated using(exists(select 1 from public.festival_members where user_id=(select auth.uid()) and role in ('editor','admin'))) with check(exists(select 1 from public.festival_members where user_id=(select auth.uid()) and role in ('editor','admin')));
