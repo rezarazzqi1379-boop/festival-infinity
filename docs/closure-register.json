@@ -11,7 +11,13 @@
       "id": "CI",
       "status": "open",
       "acceptance": "successful hosted build and tests",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "local mock test",
+          "date": "2026-11-30",
+          "result": "16/16 pass on Node 22.16; manually reproduced current seven source/test files; no hosted CI or real session verified"
+        }
+      ]
     },
     {
       "id": "PR",
@@ -23,13 +29,25 @@
       "id": "AUTH",
       "status": "open",
       "acceptance": "real authorized sessions and RLS checks",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "local mock test",
+          "date": "2026-11-30",
+          "result": "16/16 pass on Node 22.16; manually reproduced current seven source/test files; no hosted CI or real session verified"
+        }
+      ]
     },
     {
       "id": "DATA",
       "status": "open",
       "acceptance": "shared CRUD and migration reconciliation",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "local mock test",
+          "date": "2026-11-30",
+          "result": "16/16 pass on Node 22.16; manually reproduced current seven source/test files; no hosted CI or real session verified"
+        }
+      ]
     },
     {
       "id": "ADMIN",
