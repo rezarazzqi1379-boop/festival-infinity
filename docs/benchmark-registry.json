@@ -1,0 +1,119 @@
+{
+  "version": "7.1",
+  "status": "proposed",
+  "criteria": {
+    "business_fit": 25,
+    "usability": 20,
+    "architecture": 20,
+    "cost": 15,
+    "security_license": 10,
+    "measured_improvement": 10
+  },
+  "references": [
+    {
+      "domain": "admin",
+      "name": "Refine",
+      "source": "https://github.com/refinedev/refine",
+      "version": null,
+      "license": null,
+      "score": null,
+      "status": "candidate",
+      "tested": false
+    },
+    {
+      "domain": "admin",
+      "name": "React Admin",
+      "source": "https://github.com/marmelab/react-admin",
+      "version": null,
+      "license": null,
+      "score": null,
+      "status": "candidate",
+      "tested": false
+    },
+    {
+      "domain": "presentation",
+      "name": "Slidev",
+      "source": "https://github.com/slidevjs/slidev",
+      "version": null,
+      "license": null,
+      "score": null,
+      "status": "candidate",
+      "tested": false
+    },
+    {
+      "domain": "presentation",
+      "name": "Reveal.js",
+      "source": "https://github.com/hakimel/reveal.js",
+      "version": null,
+      "license": null,
+      "score": null,
+      "status": "candidate",
+      "tested": false
+    },
+    {
+      "domain": "BI",
+      "name": "Metabase",
+      "source": "https://github.com/metabase/metabase",
+      "version": null,
+      "license": null,
+      "score": null,
+      "status": "candidate",
+      "tested": false
+    },
+    {
+      "domain": "operations",
+      "name": "ERPNext",
+      "source": "https://github.com/frappe/erpnext",
+      "version": null,
+      "license": null,
+      "score": null,
+      "status": "candidate",
+      "tested": false
+    },
+    {
+      "domain": "visual",
+      "name": "Awwwards",
+      "source": "https://www.awwwards.com/",
+      "version": null,
+      "license": null,
+      "score": null,
+      "status": "candidate",
+      "tested": false
+    },
+    {
+      "domain": "retail",
+      "name": "Eataly",
+      "source": "https://www.eataly.com/",
+      "version": null,
+      "license": null,
+      "score": null,
+      "status": "candidate",
+      "tested": false
+    },
+    {
+      "domain": "retail",
+      "name": "Erewhon",
+      "source": "https://erewhon.com/",
+      "version": null,
+      "license": null,
+      "score": null,
+      "status": "candidate",
+      "tested": false
+    },
+    {
+      "domain": "retail",
+      "name": "Whole Foods",
+      "source": "https://www.wholefoodsmarket.com/",
+      "version": null,
+      "license": null,
+      "score": null,
+      "status": "candidate",
+      "tested": false
+    }
+  ],
+  "gate": "No superiority or replacement without comparable baseline, evidence, license, security, migration and regression tests",
+  "cadence": {
+    "weekly": "delta review",
+    "monthly": "full review"
+  }
+}
