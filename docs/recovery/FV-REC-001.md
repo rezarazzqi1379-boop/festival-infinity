@@ -1,0 +1,3 @@
+# FV-REC-001 — Source recovery
+
+Verified 2026-11-30: Library archive FESTIVAL_P02_004_Recovery_and_Prototype.zip, 50,529,987 bytes; SHA-256 `88a1b33d0e8be3bd89a0e49b88d5100d1bb47e1f20eb18a2a5cfbba50a494d47`; ZIP CRC test passed. 777 entries, including 214 Isle Thorne, 33 Atelier, 9 Midblock source entries and built output/evidence. This is P02, not RAPID-0.1. Original archive remains in Library. Public repository transfer of raw assets is withheld pending per-asset licensing and confidentiality review. No production changes. Next: audit source and dependency locks, reproduce builds, import cleared code on development branch, integrate existing workspace, recover RAPID independently. Do not treat archived build logs as current tests.
