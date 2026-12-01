@@ -1,6 +1,6 @@
 export const normalize=v=>String(v??'').normalize('NFKC').replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/\u200c/g,' ').toLocaleLowerCase('fa').trim();
 export const readKind=r=>r.kind==='report'&&(r.body?.chapter_v116||r.body?.chapter_v115||r.body?.chapter_v114||r.body?.chapter_v11)?'report':r.kind==='concept'?'concept':r.kind==='idea'?'idea':null;
-export const recordId=value=>/^(?:F(?:0[1-9]|[1-9][0-9]|10[0-6])|C0[1-4]|CH(?:0[1-9]|1[0-9]|2[0-7]))$/.test(String(value??''))?String(value):null;
+export const recordId=value=>/^(?:F(?:0[1-9]|[1-9][0-9]|10[0-8])|C0[1-4]|CH(?:0[1-9]|1[0-9]|2[0-7]))$/.test(String(value??''))?String(value):null;
 export function readingMinutes(sections,lead=''){const words=[lead,...sections.map(s=>s[1]??'')].join(' ').trim().split(/\s+/).filter(Boolean).length;return Math.max(1,Math.ceil(words/180));}
 export function selectRecords(rows,kind='all',query=''){const q=normalize(query);return rows.filter(r=>readKind(r)&&(kind==='all'||readKind(r)===kind)&&normalize([r.id,r.title,JSON.stringify(r.body??{})].join(' ')).includes(q)).sort((a,b)=>{const rank={report:0,concept:1,idea:2};return rank[readKind(a)]-rank[readKind(b)]||a.id.localeCompare(b.id,'en',{numeric:true})})}
 function readDetail114(r){
@@ -30,6 +30,10 @@ export function readDetail(r){
  if(b.editorial_v120){const c=b.editorial_v120;d=readDetail114({...r,body:{...b,editorial_v114:c}});d.sections.splice(2,0,['نمونه تجربه در عمل',c.service_preview]);d.sections.splice(d.sections.length-1,0,['برنامه ارتباطات و بازاریابی',c.marketing],['پاسخ به سؤال مدیر',c.board_answer]);d.related=c.related_ids??[]}
  else d=readDetail116(r);
  if(local){d.stage='پرونده اقدسیه ۱۲.۰؛ پیشنهاد آزمون‌نشده';d.sections.splice(0,0,['تناسب با امکانات اقدسیه',local.fit]);if(r.kind==='idea'){const stages={1:'قابل بررسی با امکانات جاری',2:'مشروط به هماهنگی محدود',3:'نیازمند مطالعه یا سرمایه‌گذاری',4:'نوآوری آزمایشی'};const types={A:'مدل عرضه‌شده جهانی',B:'اقتباس پیشنهادی؛ اعتبار شاهد در رجیستری',C:'ترکیب محلی تأییدنشده',D:'طراحی آزمون‌نشده؛ بدون ادعای اولین در جهان'};d.sections.splice(d.sections.length-1,0,['مسیر اجرا و نوع شواهد',types[local.group]+'؛ '+stages[local.execution_group]+'؛ امکانات: '+local.assets+'. '+local.next_action]);}d.related=[...new Set([...(d.related??[]),...(local.related_ids??[])])];d.local=local}
- if(chapter){d.stage='فصل مدیریتی اقدسیه ۱۲.۰؛ پیشنهاد آزمون‌نشده';d.sections.splice(0,0,['نتیجه اختصاصی برای اقدسیه',chapter.text]);}
+ if(chapter){d.stage='فصل مدیریتی؛ پیشنهاد آزمون‌نشده';d.sections.splice(0,0,['نتیجه اختصاصی برای اقدسیه',chapter.text]);}
+ const growth=b.growth_review_v121;
+ if(growth){d.stage='پیشنهاد تجاری؛ در انتظار آزمون میدانی';d.sections.splice(1,0,['ایده خلاقانه؛ '+growth.headline,growth.activation],['سنجش ارزش تجاری',growth.measurement]);}
+ if(b.executive_v121)d.sections.unshift(['جمع‌بندی مدیریتی',b.executive_v121]);
+ d.stage=r.kind==='idea'?'پیشنهاد تجاری؛ آزمون‌نشده':r.kind==='concept'?'مسیر پیشنهادی توسعه':'فصل مدیریتی';
  return d
 }
