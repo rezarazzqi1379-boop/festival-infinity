@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {conceptSvg} from '../preview/proposal-concept-art.mjs';
+test('four original concept scenes are distinct and full-size',()=>{const v=['meal','delivery','discovery','personal'].map(conceptSvg);assert.equal(new Set(v).size,4);for(const s of v){assert.ok(s.includes('viewBox="0 0 1000 570"'));assert.ok(s.length>2500);assert.ok(!s.includes('<script'));assert.ok(!s.includes('href='));}});
+test('scene selector rejects unrecognized keys',()=>{assert.equal(conceptSvg('__proto__'),null);assert.equal(conceptSvg('not-real'),null);});
