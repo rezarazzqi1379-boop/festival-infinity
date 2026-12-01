@@ -9,7 +9,8 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "2.49.4",
-    "reveal.js": "5.2.1"
+    "reveal.js": "5.2.1",
+    "@fontsource-variable/vazirmatn": "5.2.8"
   },
   "devDependencies": {
     "vite": "6.4.1"
