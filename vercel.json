@@ -5,7 +5,7 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "/preview/workspace.html",
+      "destination": "/preview/proposal.html",
       "permanent": false
     }
   ],
