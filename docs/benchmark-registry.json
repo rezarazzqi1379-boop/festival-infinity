@@ -56,15 +56,30 @@
       "domain": "presentation",
       "name": "Reveal.js",
       "source": "https://github.com/hakimel/reveal.js",
-      "version": null,
-      "license": "MIT (upstream documentation)",
+      "version": "5.2.1",
+      "license": "MIT",
       "score": null,
-      "status": "source-reviewed",
+      "status": "preview-deployed",
       "tested": false,
       "strength": "HTML presentation, PDF, nested slides",
       "gap": "requires content and RTL tests",
-      "license_source": "https://github.com/hakimel/reveal.js",
-      "reviewed_at": "2026-12-01"
+      "license_source": "https://github.com/hakimel/reveal.js/blob/5.2.1/LICENSE",
+      "reviewed_at": "2026-12-01",
+      "build_verified": true,
+      "evidence": {
+        "commit": "838565f782ee5ec495f96549917a09436a6cb4f5",
+        "deployment": "dpl_7KZ3LPb6gGdK4zX5Z6RCUDvSuWrT",
+        "build_seconds": 6,
+        "existing_tests_passed": 26,
+        "presentation_js_gzip_kb": 29.92
+      },
+      "blockers": [
+        "browser interaction",
+        "RTL mobile",
+        "font license audit",
+        "dependency audit",
+        "comparison with Slidev"
+      ]
     },
     {
       "domain": "BI",
