@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "preview": "https://festival-portal-dch55bk7a-rezarazzqi1379-6402s-projects.vercel.app",
+  "integration": "navigation-only",
+  "modules": [
+    {
+      "id": "presentation",
+      "product": "Reveal.js",
+      "version": "6.0.2",
+      "state": "deployed-http-verified",
+      "source": "https://github.com/hakimel/reveal.js",
+      "license": "MIT"
+    },
+    {
+      "id": "shell",
+      "product": "Tabler",
+      "version": "1.4.0",
+      "state": "deployed-build-verified",
+      "source": "https://github.com/tabler/tabler",
+      "license": "MIT"
+    },
+    {
+      "id": "refine",
+      "product": "Refine",
+      "state": "candidate",
+      "version": null,
+      "license": null
+    },
+    {
+      "id": "twenty",
+      "product": "Twenty",
+      "state": "candidate",
+      "version": null,
+      "license": null
+    },
+    {
+      "id": "metabase",
+      "product": "Metabase",
+      "state": "candidate",
+      "version": null,
+      "license": null
+    },
+    {
+      "id": "payload",
+      "product": "Payload",
+      "state": "candidate",
+      "version": null,
+      "license": null
+    },
+    {
+      "id": "plane",
+      "product": "Plane",
+      "state": "candidate",
+      "version": null,
+      "license": null
+    },
+    {
+      "id": "n8n",
+      "product": "n8n",
+      "state": "candidate",
+      "version": null,
+      "license": null
+    }
+  ]
+}
