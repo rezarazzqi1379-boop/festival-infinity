@@ -33,6 +33,7 @@ export function readDetail(r){
  if(chapter){d.stage='فصل مدیریتی؛ پیشنهاد آزمون‌نشده';d.sections.splice(0,0,['نتیجه اختصاصی برای اقدسیه',chapter.text]);}
  const growth=b.growth_review_v121;
  if(growth){d.stage='پیشنهاد تجاری؛ در انتظار آزمون میدانی';d.sections.splice(1,0,['ایده خلاقانه؛ '+growth.headline,growth.activation],['سنجش ارزش تجاری',growth.measurement]);}
+ if(b.signature_link_v121){d.related=[...new Set([...(d.related??[]),...(b.signature_link_v121.ids??[])])]}
  if(b.executive_v121)d.sections.unshift(['جمع‌بندی مدیریتی',b.executive_v121]);
  d.stage=r.kind==='idea'?'پیشنهاد تجاری؛ آزمون‌نشده':r.kind==='concept'?'مسیر پیشنهادی توسعه':'فصل مدیریتی';
  return d
