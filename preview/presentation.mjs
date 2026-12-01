@@ -1,9 +1,10 @@
+import '@fontsource-variable/vazirmatn';
 import Reveal from 'reveal.js';
 import 'reveal.js/dist/reveal.css';
 import 'reveal.js/dist/theme/white.css';
 const style=document.createElement('style');style.textContent=`
 :root{--ink:#203b32;--paper:#f5efe5;--wine:#742f40}
-body{background:var(--paper)}.reveal{font-family:Tahoma,sans-serif;color:var(--ink);font-size:30px}
+body{background:var(--paper)}.reveal{font-family:'Vazirmatn Variable',Vazirmatn,Tahoma,sans-serif;color:var(--ink);font-size:30px}
 .reveal .slides{text-align:right}.reveal .slides section{box-sizing:border-box;padding:56px 70px;border-right:8px solid var(--wine)}
 .reveal h1,.reveal h2{font-family:inherit;text-transform:none;color:var(--ink);line-height:1.55;font-size:1.8em}
 .reveal h1{font-size:2.5em}.reveal .folio{display:block;font-size:.55em;letter-spacing:0;color:var(--wine);margin-bottom:36px}
