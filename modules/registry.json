@@ -1,30 +1,55 @@
 {
-  "schemaVersion": 1,
-  "preview": "https://festival-portal-dch55bk7a-rezarazzqi1379-6402s-projects.vercel.app",
+  "schemaVersion": 2,
+  "lastAuditedAt": "2027-01-01",
+  "preview": null,
+  "previewStatus": "not-verified",
+  "previewNote": "The existing Vercel project has a READY deployment, but its Git source is not exposed and the project has no linked Git project in the current team context. Do not present it as a branch Preview.",
   "integration": "navigation-only",
   "modules": [
     {
       "id": "presentation",
       "product": "Reveal.js",
-      "version": "6.0.2",
-      "state": "deployed-http-verified",
+      "version": "6.0.2 (vendored bundle declared in prior registry)",
+      "state": "vendor-present; browser-and-RTL-not-tested",
       "source": "https://github.com/hakimel/reveal.js",
-      "license": "MIT"
+      "license": "MIT",
+      "evidence": "modules/presentation/vendor/reveal/LICENSE",
+      "compatibilityNote": "package.json separately pins reveal.js 5.2.1; modules/presentation/index.html references the vendored bundle. Resolve this version split before production."
     },
     {
       "id": "shell",
       "product": "Tabler",
-      "version": "1.4.0",
-      "state": "deployed-build-verified",
+      "version": "1.4.0 (historical registry claim)",
+      "state": "not-reverified-in-current-branch",
       "source": "https://github.com/tabler/tabler",
-      "license": "MIT"
+      "license": "MIT",
+      "evidence": null,
+      "note": "No current branch build or protected Git Preview evidence ties this module to the latest READY Vercel deployment."
     },
     {
       "id": "refine",
-      "product": "Refine",
-      "state": "candidate",
-      "version": null,
-      "license": null
+      "product": "Refine Core",
+      "version": "5.0.12",
+      "state": "source-reviewed; not-installed; not-tested",
+      "source": "https://github.com/refinedev/refine",
+      "license": "MIT"
+    },
+    {
+      "id": "react-admin",
+      "product": "React-admin",
+      "version": "5.15.9",
+      "state": "source-reviewed; not-installed; not-tested",
+      "source": "https://github.com/marmelab/react-admin",
+      "license": "MIT"
+    },
+    {
+      "id": "slidev",
+      "product": "Slidev",
+      "version": "53.5.2",
+      "state": "source-reviewed; not-installed; not-tested",
+      "source": "https://github.com/slidevjs/slidev",
+      "license": "MIT",
+      "compatibilityNote": "Documented Node.js minimum is >=22.22.0; current local runtime is 22.16.0."
     },
     {
       "id": "twenty",
