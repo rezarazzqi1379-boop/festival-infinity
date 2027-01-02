@@ -22,7 +22,7 @@
       "strength": "headless React, auth/access/i18n providers",
       "gap": "requires UI composition; no measured benefit against current modular shell",
       "license_source": "https://github.com/refinedev/refine/blob/main/documentation/docs/further-readings/license.md",
-      "reviewed_at": "2027-01-01"
+      "reviewed_at": "2027-01-02"
     },
     {
       "domain": "admin",
@@ -36,21 +36,21 @@
       "strength": "CRUD, data providers, filtering, auth/permissions and i18n",
       "gap": "Material UI stack and additional dependencies; RTL and Supabase membership adapter compatibility unverified",
       "license_source": "https://github.com/marmelab/react-admin/blob/master/LICENSE.md",
-      "reviewed_at": "2027-01-01"
+      "reviewed_at": "2027-01-02"
     },
     {
       "domain": "presentation",
       "name": "Slidev",
       "source": "https://github.com/slidevjs/slidev",
-      "version": "53.5.2",
+      "version": "54.0.0",
       "license": "MIT",
       "score": null,
       "status": "source-reviewed",
       "tested": false,
       "strength": "Markdown/Vue 3 presentations, Vite, export to PDF/PNG/PPTX",
-      "gap": "separate Vue presentation toolchain; current CI Node 22.16.0 is below documented Node >=22.22.0 requirement",
+      "gap": "separate Vue 3 toolchain; documented Node >=22.22.0 requirement is above the inspected local Node 22.16.0 runtime",
       "license_source": "https://github.com/slidevjs/slidev/blob/main/LICENSE",
-      "reviewed_at": "2027-01-01"
+      "reviewed_at": "2027-01-02"
     },
     {
       "domain": "presentation",
@@ -65,7 +65,7 @@
       "strength": "HTML presentation, PDF, nested slides, mobile controls and documented security fixes in 6.0.2",
       "gap": "migration from 5.2.1 and Persian RTL/mobile regression tests not completed",
       "license_source": "https://github.com/hakimel/reveal.js/blob/6.0.2/LICENSE",
-      "reviewed_at": "2027-01-01",
+      "reviewed_at": "2027-01-02",
       "previous_build_evidence": {
         "commit": "838565f782ee5ec495f96549917a09436a6cb4f5",
         "deployment": "dpl_7KZ3LPb6gGdK4zX5Z6RCUDvSuWrT",
@@ -136,17 +136,17 @@
     }
   ],
   "latest_review": {
-    "date": "2027-01-01",
-    "scope": "admin and presentation candidates",
+    "date": "2027-01-02",
+    "scope": "fresh official-source delta review of admin and presentation candidates",
     "sources": [
       "https://www.npmjs.com/package/@refinedev/core",
       "https://www.npmjs.com/package/react-admin",
-      "https://www.npmjs.com/package/@slidev/cli",
-      "https://github.com/hakimel/reveal.js/releases/tag/6.0.2",
-      "https://revealjs.com/installation/"
+      "https://github.com/slidevjs/slidev/blob/main/packages/slidev/package.json",
+      "https://github.com/slidevjs/slidev/blob/main/README.md",
+      "https://github.com/hakimel/reveal.js/releases"
     ],
-    "decision": "No package installed or dependency changed. React-admin 5.15.9 is current in the source check but adds a Material UI-oriented stack; Refine 5.0.12 remains headless and needs custom UI composition. Slidev 53.5.2 requires Node.js >=22.22.0 and adds Vue 3. Reveal.js 6.0.2 remains the closest fit to the existing HTML/Vite presentation, but migration from pinned 5.2.1 is deferred until isolated RTL/mobile and dependency tests pass.",
-    "execution_limit": "The current execution container has Node 22.16.0 but no Docker binary and cannot resolve github.com; local package installation/build was therefore not possible in this run. Hosted GitHub CI is the executable build evidence.",
+    "decision": "No package installed or dependency changed. Refine 5.0.12 remains headless and needs custom UI composition. React-admin 5.15.9 provides more batteries-included CRUD but adds a Material UI-oriented stack. Slidev latest inspected package is 54.0.0, MIT, and requires Node >=22.22.0; it adds Vue 3 and is not a fit for the current Node 22.16.0 environment. Reveal.js 6.0.2 remains the closest fit to the existing HTML/Vite presentation, but migration from pinned 5.2.1 is deferred until isolated RTL/mobile and dependency tests pass.",
+    "execution_limit": "The current execution environment has no Docker CLI and prior local clone attempt could not resolve github.com. No local install/build is claimed. Hosted GitHub CI remains the executable build evidence.",
     "status": "source-reviewed",
     "tested": false
   },
